@@ -1,3 +1,11 @@
+## EGP と　IGP
+
+- EGP(Exterior Gateway Protocol)  
+自律システム間の経路制御に利用されるプロトコル。  
+
+- IGP(Interior Gateway Protocol)  
+自律システム（ルーティングドメイン）内部でダイナミックルーティングに利用されるプロトコル。  
+
 ## その他のトランスポートプロトコル
 
 * UDP-Lite(Lightweight User Datagram Protocol)  
