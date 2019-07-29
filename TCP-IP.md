@@ -1,3 +1,29 @@
+## アプリケーションプロトコル
+
+TCPやIPなどのプロトコルはアプリケーションの種類に依らず使えるように設計された汎用性の高いプロトコル。  
+アプリケーションプロトコルは実用的なアプリケーションを実現するために作られたプロトコル。  
+
+- TELNET
+遠隔ログインプロトコル
+
+- SSH
+暗号化された遠隔ログインプロトコル
+
+- FTP
+ファイル転送プロトコル
+
+- SMTP(Simple Mail Transfer Protocol)
+メール送信用プロトコル  
+
+- MIME(Multipurpose Internet Mail Extensions)
+電子メールで動画や静止画を取り扱うためのフォーマット
+
+- POP(Post Office Protocol)
+電子メールを受信するためのプロトコル。電子メールの管理をクライアント側で行う。
+
+- IMAP(Internet Message Access Protocol)
+電子メールを受信するためのプロトコル。電子メールの管理をサーバー側で行う。
+
 ## MPLS(Multi Protocol Label Switching)
 
 IPパケットにラベルを設定し、ラベルに基づいて転送する仕組み。
