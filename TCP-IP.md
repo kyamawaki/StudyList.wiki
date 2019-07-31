@@ -1,3 +1,23 @@
+## P2P(Peer To Peer)
+ネットワーク上に展開する各ホストがサーバーなどを介さずに1対1で直接接続し通信を行う形態。  
+P2Pでは各ホストがクライアントとサーバー両方の機能を持ち、対等な関係でサービスを相互に提供する。  
+
+## LDAP(Lightweight Directory Access Protocol)
+ディレクトリサービスにアクセスするためのプロトコル。  
+LDAPはディレクトリツリーの構造とデータ型、命名規則、ディレクトリツリーへのアクセス手順、セキュリティを定めている。  
+※ディレクトリサービスはネットワーク上に存在する様々な資源に関してデータベース的に情報を提供するサービス。  
+
+## マルチメディアを実現する技術
+
+- SIP(Session Initiation Protocol)  
+端末間でメッセージのやり取りにより呼制御を行い、マルチメディア通信のおぜん立てをする。  
+SIP自体はマルチメディアデータの転送は行わない。  
+
+- RTP(Real-Time Protocol)  
+UDPでリアルタイムなマルチメディア通信を実現するためのプロトコル。  
+それぞれのパケットにタイムスタンプとシーケンス番号を作ることで、データの順番、パケットロスを把握する。  
+RTPを補助するプロトコルとしてRTCP(RTP Control Protocol)が存在する。
+
 ## SNMP(Simple Network Management Protocol)
 
 ネットワーク機器の動作チェックや混雑具合などを調べて管理するためのプロトコル。  
@@ -37,25 +57,25 @@ WEBサーバーが外部プログラムを呼び出すサーバーサイドア�
 TCPやIPなどのプロトコルはアプリケーションの種類に依らず使えるように設計された汎用性の高いプロトコル。  
 アプリケーションプロトコルは実用的なアプリケーションを実現するために作られたプロトコル。  
 
-- TELNET
+- TELNET  
 遠隔ログインプロトコル
 
-- SSH
+- SSH  
 暗号化された遠隔ログインプロトコル
 
-- FTP
+- FTP  
 ファイル転送プロトコル
 
-- SMTP(Simple Mail Transfer Protocol)
+- SMTP(Simple Mail Transfer Protocol)  
 メール送信用プロトコル  
 
-- MIME(Multipurpose Internet Mail Extensions)
+- MIME(Multipurpose Internet Mail Extensions)  
 電子メールで動画や静止画を取り扱うためのフォーマット
 
-- POP(Post Office Protocol)
+- POP(Post Office Protocol)  
 電子メールを受信するためのプロトコル。電子メールの管理をクライアント側で行う。
 
-- IMAP(Internet Message Access Protocol)
+- IMAP(Internet Message Access Protocol)  
 電子メールを受信するためのプロトコル。電子メールの管理をサーバー側で行う。
 
 ## MPLS(Multi Protocol Label Switching)
