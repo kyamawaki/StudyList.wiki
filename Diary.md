@@ -1,0 +1,13 @@
+## 2019-09-23
+<pre>
+Ubuntu（物理PC上）に別PCのWindowsからSSHアクセスする環境を整え中。  
+まず、UbuntuにSSH-Serverをインストール。
+それからWindowsにWindows Subsystem for Linux を使ってUbuntu18.0.4 LTSをインストール。
+https://qiita.com/Aruneko/items/c79810b0b015bebf30bb#%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A
+TeraTermも考えてみたが、puttyを入れるのが面倒だったので、今回の構成にした。
+
+Ubuntuをインストール後、Ubuntu-Sererにpingが通ることを確認。
+OpenSSH Clientを使うので、インストール。
+その後、下記コマンドでアクセスすることができた。
+$ssh <Ubuntu-Svr-IP>
+</pre>
