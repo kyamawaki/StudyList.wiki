@@ -1,3 +1,8 @@
+## 2019-09-30
+<pre>
+next html (https://www.w3schools.com/html/html_blocks.asp)
+</pre>
+
 ## 2019-09-28
 <pre>
 Remmina でRDP接続したWin10の画面が最低解像度だった。
