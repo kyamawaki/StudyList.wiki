@@ -1,3 +1,12 @@
+## 2019-10-01
+<pre>
+HiSpeedCameraアプリケーションの[File - New Camera - Interface]でUSB3.0か2.0の判断をしている。
+どういう基準で行っているか正確には不明だが、USBの転送速度で行っているのではないかと推測される。
+1. Spenaker SDK の SpinView.exe を実行して、カメラデバイスを選択する。
+2. Featuresペインで「Grasshopper3 ...」> Transport Layer Control > Current Speed が
+3. "High Speed"なら、USB 2.0と判断している。"Ultra Speed"ならUSB 3.0。
+</pre>
+
 ## 2019-09-30
 <pre>
 next html (https://www.w3schools.com/html/html_blocks.asp)
