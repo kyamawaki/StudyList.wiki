@@ -1,3 +1,11 @@
+## 2019-10-16
+<pre>
+・Newtonsoft.Jsonを使ったとき、デフォルト値（例えば0）でもJson出力したいときは下記のようにする。
+
+  [JsonProperty(DefaultValueHandling = DefaultValueHandling.Populate)]
+  public int Progress { get; set; }
+</pre>
+
 ## 2019-10-15
 <pre>
 ・MIRのWin10版で音割れする件だが、音声ビットレートを変更することで対応できた。
