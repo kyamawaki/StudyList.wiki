@@ -4,6 +4,10 @@
 
   [JsonProperty(DefaultValueHandling = DefaultValueHandling.Populate)]
   public int Progress { get; set; }
+
+・Robinの音声はVBRなのでビットレートは可変。
+・エクスプローラーが表示する音声ビットレートはデータサイズから動画分を引き、残りを時間で割ったものと推測される。
+　そのため、分割したファイルなどはソースが同一でも音声ビットレートは一致しないこともある。
 </pre>
 
 ## 2019-10-15
