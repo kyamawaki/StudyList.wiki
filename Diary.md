@@ -1,3 +1,8 @@
+## 2019-10-30
+<pre>
+・Windows の Jenkins の Java.exe はJenkinsフォルダ下の"jre"にある。
+</pre>
+
 ## 2019-10-25
 <pre>
 ・MIRの場合、リモートデバッグは管理者権限で開かないといけない模様。
