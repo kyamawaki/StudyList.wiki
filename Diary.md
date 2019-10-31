@@ -1,3 +1,8 @@
+## 2019-10-31
+<pre>
+・自身をスーパーユーザーにするには"sudo -i"を使用すればよい。感激！！！
+</pre>
+
 ## 2019-10-30
 <pre>
 ・Windows の Jenkins の Java.exe はJenkinsフォルダ下の"jre"にある。
