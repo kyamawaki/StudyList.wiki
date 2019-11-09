@@ -1,3 +1,9 @@
+## 2019-11-09
+<pre>
+Inno Setupを使ってサービスをインストール、アンインストールする方法
+https://stackoverflow.com/questions/16517974/inno-setup-installing-windows-services-using-sc-create
+</pre>
+
 ## 2019-10-31
 <pre>
 ・自身をスーパーユーザーにするには"sudo -i"を使用すればよい。感激！！！
