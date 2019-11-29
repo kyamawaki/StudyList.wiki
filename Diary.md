@@ -1,3 +1,19 @@
+## 2019-11-29
+<pre>
+**32bitアプリから64bitアプリへのアクセス方法**
+using Microsoft.Win32;
+RegistryView regView = (動作環境==Win32) ? RegistryView.Registry32 : RegistryView.Registry64;
+using (RegistryKey baseKey = RegistryKey.OpenBaseKey(RegistryHive.LocalMachine, regView))
+{
+     RegistryKey regKey = baseKey.OpenSubKey(subKey);
+     return regKey.GetValue(valueName);
+}
+
+**関数ポインタの定義方法**
+・（誤）typedef ULONG WINAPI (*FilterEnableProc)();
+・（正）typedef ULONG (WINAPI *FilterEnableProc)();
+</pre>
+
 ## 2019-11-27
 <pre>
 VS 2010 C++の設定チップス
