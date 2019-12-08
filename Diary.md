@@ -1,3 +1,28 @@
+## 2019-12-08
+<pre>
+USB-HDDをUbutuで使えるようにする方法。(gparted)
+1. gparted というツールをインストールする。"sudo apt-get install gparted"
+2. gparted 起動する。
+3. 右上のドロップダウンリストから、対象のHDDを選択する。eg. "/dev/sdb"
+4. 「デバイス > パーティションテーブルの作成」でパーティションテーブルを作成する。
+5. 「パーティション > 新規」でパーティションを作成する。
+6. 「編集 > 保留中のすべての操作を適用する」で操作を実行する。
+7. sudo mount /dev/sdb1 /media/nas01 でマウントする。(/media/nas01は予め作成しておくこと)
+
+USB-HDDをUbutuで使えるようにする方法。(parted)
+1. sudo parted -l で対象となるディスクを見つけておく。（今回は/dev/sdbとする）
+2. sudo parted /dev/sdb を実行して対話モードに入る。
+3. "mklabel gpt" を実行してパーティションテーブルを作成する。
+4. "mkpart" を実行する。
+　パーティション名：nas01
+　ファイルシステム名：ext4
+　開始：0%
+　終了：100%
+5. "q" で終了。
+6. sudo mkfs -t ext4 /dev/sdb1 を実行してフォーマットする。
+7. sudo mount /dev/sdb1 /media/nas01 でマウントする。(/media/nas01は予め作成しておくこと)
+</pre>
+
 ## 2019-12-04
 <pre>
 ADVANCIA接続テスト。Win10を上側ポート(COM1)につなぐことで通信できた。
