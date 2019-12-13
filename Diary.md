@@ -1,3 +1,9 @@
+## 2019-12-13
+<pre>
+WNetAddConnection2()のユーザー名にはドメイン名も含んだ形で指定しないと接続できないことがある。(eg. domain\kyamawaki)
+https://blogs.msdn.microsoft.com/japan_platform_sdkwindows_sdk_support_team_blog/2015/07/05/wnetaddconnection2-api-wnetaddconnection3-api-lpusername/
+</pre>
+
 ## 2019-12-08
 <pre>
 USB-HDDをUbutuで使えるようにする方法。(gparted)
