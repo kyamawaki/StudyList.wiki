@@ -1,3 +1,9 @@
+## 2019-12-19
+<pre>
+IISとIIS Expressでルートフォルダが異なる。
+例えばIISでは"http:://[server]/site/controller"となっていた場合、IIS Expressでは"http://localhost:11111/controller"となる。
+</pre>
+
 ## 2019-12-16
 <pre>
 SRTプロトコル(Secure Reliable Protocol)
