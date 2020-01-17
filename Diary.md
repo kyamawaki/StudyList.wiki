@@ -1,3 +1,12 @@
+## 1/17
+* Jenkinsで"GC overhead limit exceeded"が出るのは、javaが使えるメモリが足りないときに発生する。  
+  jenkins.xmlのargumentsを変更すれば使用メモリ量を変更できる。
+<pre>
+eg. -Xms1024M -Xmx2048M
+  Xms - for minimum limit
+  Xmx - for maximum limit
+</pre>
+
 ## 1/14
 * ubuntu のアップデート
 1. リポジトリにアクセスできなかったので、/etc/apt/apt.confにproxyサーバーを追加。  
