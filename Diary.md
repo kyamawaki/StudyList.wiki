@@ -1,3 +1,24 @@
+## 1/27
+* SysPrep実行のたびにUWF機能の有効化を行うこと。  
+<pre>
+コントロールパネル＞プログラムと機能＞Windowsの機能の有効化または無効化＞デバイスのロックダウン
+1. Unified Write Filterを削除
+2. 再起動
+　UWFが無効になることでMirSystemHelper.UwfHelperでエラーメッセージが出る場合があるが、それは無視してください。
+3. Unified Write Filterを追加
+4. 再起動
+5. DOS窓で "uwfmgr get-config"を実行。失敗したときは「Unified Write Filterを削除」から繰り返す。
+</pre>
+  有効化を忘れると、次のようなエラーが出た。（ちなみに、まったく同じではない）
+<pre>
+Error      [0x0f0082] SYSPRP ActionPlatform::LaunchModule: Failure occurred while executing 'UwfSysprepGeneralize' from C:\Windows\System32\wbem\uwfwmi.dll; dwRet = 0x5
+Error                 SYSPRP ActionPlatform::ExecuteAction: Error in executing action; dwRet = 0x5
+Error                 SYSPRP ActionPlatform::ExecuteActionList: Error in execute actions; dwRet = 0x5
+Error                 SYSPRP SysprepSession::Execute: Error in executing actions from C:\Windows\System32\Sysprep\ActionFiles\Generalize.xml; dwRet = 0x5
+Error                 SYSPRP RunPlatformActions:Failed while executing SysprepSession actions; dwRet = 0x5
+Error      [0x0f0070] SYSPRP RunExternalDlls:An error occurred while running registry sysprep DLLs, halting sysprep execution. dwRet = 0x5
+Error      [0x0f00a8] SYSPRP WinMain:Hit failure while processing sysprep generalize internal providers; hr = 0x80070005</pre>
+
 ## 1/24
 * VS2017のXMLコメントの色を変えるには"XMLドキュメント xxxxx"の色を変更する。
 
