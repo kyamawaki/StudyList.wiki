@@ -1,3 +1,7 @@
+## 2/26
+* またもやAsp.NetでのJpegハンドリングで悩んだ。
+[回答](https://qiita.com/kyamawaki/items/12aa5983e8b6fcfac2dd)
+
 ## 2/3
 * clumsyというツールを使うとサーバーとの通信でエラーを発生させることができる。
 
