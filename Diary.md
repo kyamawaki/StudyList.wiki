@@ -1,3 +1,13 @@
+## 2/27
+
+* railsのDBマイグレーション手順は次の通り。
+  1. rails terminal でマイグレーションファイルを作成  
+  rails g migration <filename
+  1. db\migrate\ にファイルができているので、そこに何を行うか記述  
+  eg: add_column :users, :password, :string
+  1. ターミナルで毎グレート実行  
+  rails db:migrate
+
 ## 2/26
 * またもやAsp.NetでのJpegハンドリングで悩んだ。
 [回答](https://qiita.com/kyamawaki/items/12aa5983e8b6fcfac2dd)
