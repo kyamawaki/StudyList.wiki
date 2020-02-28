@@ -2,7 +2,7 @@
 
 * railsのDBマイグレーション手順は次の通り。
   1. rails terminal でマイグレーションファイルを作成  
-  rails g migration <filename
+  rails g migration <filename>
   1. db\migrate\ にファイルができているので、そこに何を行うか記述  
   eg: add_column :users, :password, :string
   1. ターミナルで毎グレート実行  
