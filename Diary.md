@@ -1,3 +1,9 @@
+## 3/3
+
+* SQLiteを使うのに必要なパッケージ。
+[一覧](https://qiita.com/kyamawaki/items/26a92fb48da28a0eef7a)  
+なお、SQLite.Interop.dllを実行フォルダにコピーしておく必要がある。
+
 ## 3/2
 
 * Railsで指定URLから処理をコントローラーに飛ばすにはルーティングが必要  
