@@ -6,3 +6,21 @@
 * 引数はコンマでつなげて複数指定できる。  
 * formの値はparams[]に入っている。  
 @user=User.find_by(email: params[:email], password: params[:password])
+
+### ルーティング
+
+* Railsで指定URLから処理をコントローラーに飛ばすにはルーティングが必要  
+ルーティングはroutes.rbに記述。  
+
+### フォームの書きかた
+
+* フォームを挿入するには erb に次のような記述を行う。  
+  <%= form_tag("/hoge") do %>  
+  <% end %>  
+
+### Validate
+
+* railsで項目が必ず存在することを保証するには次の処理を行う。
+  1. モデルに次の行を追加する  
+  validates:<DBの項目名>,{presence:true}  ※presence=存在すること
+
