@@ -1,5 +1,8 @@
 ### redirect_toとrenderの違い
 
+### ビューで使う変数
+
+* @+変数名（例えば@email）
 
 ### find_byの使い方
 
