@@ -1,3 +1,9 @@
+## 3/10
+
+* 中継URLの例  
+  rtsp://x.y.z.w/relay/relay1  
+  rtsp://x.y.z.w/vod/Movie/movie1  
+
 ## 3/3
 
 * SQLiteを使うのに必要なパッケージ。
