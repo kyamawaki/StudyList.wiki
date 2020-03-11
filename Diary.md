@@ -2,7 +2,7 @@
 
 * 中継URLの例  
   rtsp://x.y.z.w/relay/relay1  
-  rtsp://x.y.z.w/vod/Movie/movie1  
+  rtsp://x.y.z.w/vod/<category>/movie1  
 
 ## 3/3
 
