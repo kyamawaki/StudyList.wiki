@@ -1,3 +1,15 @@
+## 3/19
+
+* クイックアクセスを禁止する方法（まだできていない）
+1. 下記レジストリの所有者をAdministratorに変更  
+  コンピューター\HKEY_CLASSES_ROOT\CLSID\{679f85cb-0220-4080-b29b-5540cc05aab6}\ShellFolder
+1. Attributesの値を「a0100000 」→「a0600000」に変更。
+
+* System.Data.SQLite.SQLiteConnection.Open()でデータベースが開けなかったときの対処    
+SQLiteConnectionのコンストラクタでparseViaFrameworkをtrueにすることで回避できた。  
+テストアプリではparseViaFrameworkを使わないコンストラクタでも問題なかったが、MIRではダメだった。  
+System.Data.SQLiteのバージョンが古かったからか？
+
 ## 3/10
 
 * 中継準備  
