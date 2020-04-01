@@ -1,5 +1,10 @@
 ### redirect_toとrenderの違い
 
+### 共通処理
+
+* アクションが呼び出されるとき、before_action が必ず実行されるので、アクション共通で行いたい処理は before_action に処理をまとめる
+* すべてのコントローラーで共通する処理は application_controller でまとめられる。（各コントローラーはapplication_controllerのは静なので）
+
 ### Get/Postの使い分け
 
 * Get
