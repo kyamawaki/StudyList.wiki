@@ -1,5 +1,12 @@
 ### redirect_toとrenderの違い
 
+* redirect_to  
+HTTPリクエストをサーバーに送る。ブラウザはそこから返ってくるHTMLが表示される。  
+呼び出したActionのインスタンス変数はViewでは使用できない。
+
+* render  
+Action内でViewを指定するメソッド。Actionのインスタンス変数はViewで使用できる。
+
 ### before_action を特定のアクションのみで実行する
 
 * only を使用する。  
