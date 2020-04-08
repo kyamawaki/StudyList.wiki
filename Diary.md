@@ -1,3 +1,12 @@
+## 4/08
+
+* Dell Inspiron 13 のBoot切り替え
+1. F12連打でBOOT MENU表示。BIOS Setup(?)を選択。
+1. Security - PTT Security の[PTT On]をOFFにする。
+1. General - Advanced Boot Options の [Enable Legacy Option Roms]をONにする。
+1. Boot Sequence - [Legacy]をONにする。
+1. 再起動してF12連打。外付けHDDから起動できる。
+
 ## 3/19
 
 * クイックアクセスを禁止する方法（まだできていない）
