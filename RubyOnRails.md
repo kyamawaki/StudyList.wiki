@@ -14,7 +14,7 @@ end
 ```
 3. マイグレーションを実行する。  
 ```
-$ rails db migrate
+$ rails db:migrate
 ```
 
 ### redirect_toとrenderの違い
