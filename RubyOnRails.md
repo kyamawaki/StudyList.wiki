@@ -1,3 +1,18 @@
+### データベースマイグレーション
+
+1. マイグレーションファイルを作成する  
+次のコマンドを実行すると、db/migrate/ にマイグレーションファイルが作成される。  
+```
+$ rails g migration <file_name>  
+```
+2. マイグレーションファイルにchangeメソッドを追加する。  
+```
+def change  
+  # ここに内容を書く（カラム追加の例）
+  add_column :<table>, :<column>, :<data type>
+end
+```
+
 ### redirect_toとrenderの違い
 
 * redirect_to  
