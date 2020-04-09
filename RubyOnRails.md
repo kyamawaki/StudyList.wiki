@@ -12,6 +12,10 @@ def change
   add_column :<table>, :<column>, :<data type>
 end
 ```
+3. マイグレーションを実行する。  
+```
+$ rails db migrate
+```
 
 ### redirect_toとrenderの違い
 
