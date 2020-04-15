@@ -1,3 +1,21 @@
+### ファイルの保存
+
+* Fileクラスのwriteメソッドを使用する。バイナリの場合はbinwrite。
+```
+# フォームからファイル名を取得する
+image = params[:image]
+
+# ファイルからデータをロードし、ファイルに保存する
+"file.binwrite("public/images/#{@test.member}.jpg", image.read)
+```
+
+### 文字列中にプロパティを埋め込む処理
+
+* #{@test.member} を使用する。
+```
+"public/images/#{@test.member}.jpg"
+```
+
 ### データベースマイグレーション
 
 1. マイグレーションファイルを作成する  
