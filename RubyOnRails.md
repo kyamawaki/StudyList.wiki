@@ -1,6 +1,9 @@
 ### データベースの更新
 
 ```
+# rails consoleを起動
+rails console
+
 # レコード取得
 user = User.find(<id>)
 
