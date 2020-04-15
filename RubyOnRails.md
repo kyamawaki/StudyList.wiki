@@ -1,3 +1,19 @@
+### データベースの更新
+
+```
+# レコード取得
+user = User.find(<id>)
+
+# 変更
+user.age = 50
+
+# 更新
+user.save
+```
+
+# フォームからファイル名を取得する
+image = params[:image]
+
 ### ファイルの保存
 
 * Fileクラスのwriteメソッドを使用する。バイナリの場合はbinwrite。
