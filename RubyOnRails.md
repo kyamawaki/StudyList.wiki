@@ -1,3 +1,13 @@
+### バリデーション
+
+メンバーの属性に"presence"（存在すること）をtrueにする。
+
+```
+class User
+  validates :password, [presence:true]
+end
+```
+
 ### データベースの更新
 
 ```
@@ -14,7 +24,7 @@ user.age = 50
 user.save
 ```
 
-# フォームからファイル名を取得する
+### フォームからファイル名を取得する
 image = params[:image]
 
 ### ファイルの保存
