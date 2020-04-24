@@ -1,3 +1,17 @@
+## 4/24
+
+* VS 2010の単体テストで、テスト実行フォルダに必要なファイルをコピーする方法。
+```
+単体テストの実行フォルダは次のようになる。
+　D:\TestResults\HOSTNAME_2020-04-24_20_25_52\Out
+
+このフォルダに bin\Debug 以下のモジュールがコピーされれば良いがコピーされないことがある。
+DeploymentItemを使用することで、単体テスト実行フォルダにモジュールがコピーされる。
+    [DeploymentItem("log4net.xml")]
+    [DeploymentItem("SQLite.Interop.dll")]
+    [DeploymentItem("SQLite3.dll")]
+```
+
 ## 4/08
 
 * Dell Inspiron 13 のBoot切り替え
