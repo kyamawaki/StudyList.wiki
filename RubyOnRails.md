@@ -1,3 +1,7 @@
+### form の GET/POSTの使い分け
+
+検索はGET。更新はPOST。
+
 ### バリデーション
 
 メンバーの属性に"presence"（存在すること）をtrueにする。
