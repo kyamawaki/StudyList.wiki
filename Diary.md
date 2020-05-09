@@ -1,3 +1,12 @@
+## 5/9
+
+* GitLabの送信メールアドレス設定  
+etc/gitlab/gitlab.rb の gitlab_railes['gitlab_email_from']を変更する。  
+変更後は gitlab-ctl reconfigure を実行する。
+
+* Redmineの送信メールアドレス設定  
+管理 > 設定 > メール通知 > 送信元メールアドレス を変更
+
 ## 4/30
 
 * VS 2015でテストエクスプローラーにテストが表示されないときの対応。  
