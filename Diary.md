@@ -1,3 +1,10 @@
+## 7/22
+
+* BT.709, BT.2020  
+BT.709：HDテレビなどで採用されている色空間。  
+BT.2020：UHD, 4K, 8Kテレビなどで採用されている色空間。  
+https://www.eizo.co.jp/eizolibrary/color_management/hdr/  
+
 ## 5/9
 
 * GitLabの送信メールアドレス設定  
