@@ -5,6 +5,11 @@ BT.709：HDテレビなどで採用されている色空間。
 BT.2020：UHD, 4K, 8Kテレビなどで採用されている色空間。  
 https://www.eizo.co.jp/eizolibrary/color_management/hdr/  
 
+* DVI  
+パソコンと液晶ディスプレイなどをデジタル接続する規格。  
+1920x1200ピクセル以下はシングルリンク、1920x1200を超える場合はデュアルリンク。  
+https://www2.elecom.co.jp/cable/display/guide.html
+
 ## 5/9
 
 * GitLabの送信メールアドレス設定  
