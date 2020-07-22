@@ -1,5 +1,8 @@
 ## 7/23
 
+### OSKサイズ変更
+* http://sh-yoshida.hatenablog.com/entry/2018/02/01/012846
+
 ### Redmine関連情報
 * https://www.redmine.org/projects/redmine/wiki/RedmineUpgrade
 * https://dev.mysql.com/doc/refman/8.0/en/creating-database.html
