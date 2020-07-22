@@ -2,6 +2,7 @@
 
 ### OSKサイズ変更
 * http://sh-yoshida.hatenablog.com/entry/2018/02/01/012846
+* https://www.isunshare.com/windows-10/change-touch-keyboard-size-in-windows-10.html
 
 ### Redmine関連情報
 * https://www.redmine.org/projects/redmine/wiki/RedmineUpgrade
