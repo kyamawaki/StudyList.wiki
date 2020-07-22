@@ -1,3 +1,36 @@
+## 7/23
+
+### Redmine関連情報
+* https://www.redmine.org/projects/redmine/wiki/RedmineUpgrade
+* https://dev.mysql.com/doc/refman/8.0/en/creating-database.html
+* https://qiita.com/8amjp/items/784a664aa3eac05ab03a
+* https://qiita.com/naoki_mochizuki/items/3fda1ad6594c11d7b43c
+* https://www.redmine.org/projects/redmine/wiki/RedmineInstall#Step-10-Logging-into-the-application
+* https://qiita.com/bezeklik/items/b5c39136a8db23e2e81c
+* https://github.com/suer/redmine_export_with_journals
+* https://suer.hatenablog.com/entry/20101003/1286120294
+* https://qiita.com/teneye/items/7384bfc16df62050c437
+* https://qiita.com/hatorijobs/items/c503840c13672e12d188
+* https://qiita.com/shouta-dev/items/5f59c130abb10eb895ea
+* https://satsumahomeserver.com/blog/3612
+
+### MySql関連情報
+* http://cloudcafe.tech/?p=1413
+* https://qiita.com/catatsuy/items/9fdf4423d5f4885b9bf9
+* https://qiita.com/kiyodori/items/7281a5bdcfbcbbe03c68
+* https://qiita.com/shukan0728/items/d48936928e5ac7aaf7b2
+* https://qiita.com/tas6/items/ec7e23278ee2b40aad79
+* https://www.atmarkit.co.jp/ait/articles/1903/06/news009_2.html
+
+### Docker関連時情報
+* https://qiita.com/aminosan000/items/ef8778cbd880aa6e655c
+* https://qiita.com/neko-neko/items/de8ea13bbad32140de87
+* https://qiita.com/kkkkkkkkkk1005/items/b39302812a7ce26d70f0
+* https://docs.docker.com/engine/reference/commandline/cp/#:~:text=The%20docker%20cp%20utility%20copies,from%20STDIN%20or%20to%20STDOUT%20.
+* https://qiita.com/gita/items/fd461299d35e3b89769f
+* https://qiita.com/YumaInaura/items/3432cc3f8a8553e05a6e
+* https://qiita.com/gologo13/items/7e4e404af80377b48fd5
+
 ## 7/22
 
 * BT.709, BT.2020  
