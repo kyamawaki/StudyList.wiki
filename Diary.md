@@ -1,6 +1,7 @@
 ## 7/23
 
 ### OSKサイズ変更
+* https://dobon.net/vb/dotnet/process/movewindow.html
 * http://sh-yoshida.hatenablog.com/entry/2018/02/01/012846
 * https://www.isunshare.com/windows-10/change-touch-keyboard-size-in-windows-10.html
 
