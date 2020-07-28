@@ -1,3 +1,13 @@
+## 7/28
+
+### Linux開発環境作成時に行ったこと(readme.pdfに記載されていないこと）
+* ホーム以下のフォルダを英語に変更する  
+https://qiita.com/taiko19xx/items/d1a001bfc25245b91354
+* DNSの設定（インターネットに接続できなかったので）  
+/etc/resolvconf/resolvconf.d/base に "nameserver 8.8.8.8"を追記。  
+https://unix.stackexchange.com/questions/128220/how-do-i-set-my-dns-when-resolv-conf-is-being-overwritten/163506#163506
+* クロームのssl証明書はファイルをダブルクリックでインポートする。（メモ）
+
 ## 7/23
 
 ### OSKサイズ変更
