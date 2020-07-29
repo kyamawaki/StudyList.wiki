@@ -17,7 +17,8 @@ https://unix.stackexchange.com/questions/128220/how-do-i-set-my-dns-when-resolv-
 ### OSKサイズ変更
 * https://docs.microsoft.com/ja-jp/windows/iot-core/develop-your-app/onscreenkeyboard
 * https://dobon.net/vb/dotnet/process/movewindow.html
-* http://sh-yoshida.hatenablog.com/entry/2018/02/01/012846
+* http://sh-yoshida.hatenablog.com/entry/2018/02/01/012846  
+※アプリケーションを管理者権限で動かしていないとウインドウサイズを変更できない。
 * https://www.isunshare.com/windows-10/change-touch-keyboard-size-in-windows-10.html
 
 ### Redmine関連情報
