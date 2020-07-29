@@ -1,8 +1,22 @@
 ## 7/29
 
-### dotnet cli
+### dotnet cliによるソリューション作成
 * ソリューションを作成する "$ dotnet new sln --name Example"
-* プロジェクトを作成する "$ dotnet new sln --name Example"
+* プロジェクトを作成する（クラスライブラリ） "$ dotnet new classlib --name ClassLib"
+* プロジェクトを追加する "$ dotnet sln add ClassLib"
+* ソースを追加する プロジェクトフォルダにファイルを追加する
+* ソリューションをビルドする "$ dotone build Example"
+* クラスライブラリの単体テストを追加する "dotnet new mstest -o ClassLibTest"
+* 単体テストプロジェクトをソリューションに追加する "dotnet sln add ClassLibTest/ClassLibTest.csproj"
+* 単体テストがターゲットプロジェクを参照するように設定する "dotnet add ClassLibTest/ClassLibTest.csproj reference ClassLib/ClassLib.csproj"
+* テストを書く
+* 単体テストを実行する "$dotnet test ClassLibTest/ClassLibTest.csproj"
+* 単体テストをデバッグする  
+テストメソッドの上に[Debug Test]と記載されているので、それをクリックする。  
+以下、まだ不明  
+左サイドバーの[Run]をクリックする。  
+左ペイン上部にデバッグ用のドロップダウンがでないときは ソリューションフォルダを再度開く。  
+するとデバッグ用の設定を行ってよいかと問われるので[yes]を選択する。
 
 ### その他
 * CapsをCtrlに設定する  
