@@ -15,6 +15,7 @@ https://unix.stackexchange.com/questions/128220/how-do-i-set-my-dns-when-resolv-
 ## 7/23
 
 ### OSKサイズ変更
+* https://docs.microsoft.com/ja-jp/windows/iot-core/develop-your-app/onscreenkeyboard
 * https://dobon.net/vb/dotnet/process/movewindow.html
 * http://sh-yoshida.hatenablog.com/entry/2018/02/01/012846
 * https://www.isunshare.com/windows-10/change-touch-keyboard-size-in-windows-10.html
