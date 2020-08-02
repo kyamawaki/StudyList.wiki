@@ -26,11 +26,20 @@ https://linux.just4fun.biz/?Ubuntu/Caps-Lock%E3%82%AD%E3%83%BC%E3%82%92Ctrl%E3%8
 
 ### Linux開発環境作成時に行ったこと(readme.pdfに記載されていないこと）
 * ホーム以下のフォルダを英語に変更する  
-https://qiita.com/taiko19xx/items/d1a001bfc25245b91354
+https://qiita.com/taiko19xx/items/d1a001bfc25245b91354  
+何もダウンロードしないうちに行った方がよい。  
 * DNSの設定（インターネットに接続できなかったので）  
 /etc/resolvconf/resolvconf.d/base に "nameserver 8.8.8.8"を追記。  
 https://unix.stackexchange.com/questions/128220/how-do-i-set-my-dns-when-resolv-conf-is-being-overwritten/163506#163506
-* クロームのssl証明書はファイルをダブルクリックでインポートする。（メモ）
+* クローム  
+ssl証明書はファイルをダブルクリックでインポートする。
+* QT  
+インストール先はHPからたどり着けなかったのでバージョン番号を指定する。  
+http://download.qt.io/official_releases/qt/5.12/5.12.8/  
+* .NetCore3.1  
+ドキュメントに記載のあったwgetでは接続エラーが出てうまくダウンロードできなかった。  
+ブラウザでダウンロードすると保存できた。  
+https://packages.microsoft.com/config/ubuntu/16.04/packages-microsoft-prod.deb
 
 ## 7/23
 
