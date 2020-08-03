@@ -1,3 +1,9 @@
+## 8/3
+* VSCode for RemoteDebug  
+https://dev.classmethod.jp/articles/vs-code-remote-development-ec2/  
+* sysmain.dllが見つからない  
+https://answers.microsoft.com/en-us/windows/forum/all/windows-10-build-1903-event-1023-failure-to-load/f6ce2150-3ea7-4671-adc7-3532562d79d1  
+
 ## 7/29
 
 ### dotnet cliによるソリューション作成
