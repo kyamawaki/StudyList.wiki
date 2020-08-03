@@ -1,4 +1,6 @@
 ## 8/3
+* Visual Studio 2019 for Remote Debub  
+https://docs.microsoft.com/en-us/visualstudio/debugger/remote-debugging-dotnet-core-linux-with-ssh?view=vs-2019  
 * VSCode for RemoteDebug  
 https://dev.classmethod.jp/articles/vs-code-remote-development-ec2/  
 * sysmain.dllが見つからない  
