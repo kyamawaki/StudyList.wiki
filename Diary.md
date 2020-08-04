@@ -6,6 +6,12 @@ https://answers.microsoft.com/ja-jp/msoffice/forum/all/office365/dc7189b8-4336-4
 * VSCodeのデバッグ設定  
 指定フォルダに移動して "$ code ."を実行。画面右下に設定を追加するかどうかの通知が出るので、Yesを押して作成する。  
 https://www.atmarkit.co.jp/ait/articles/1709/01/news034.html
+* パフォーマンスモニタの拡張DLLの作り方  
+https://www.keicode.com/windows/how-to-use-perfmon.php  
+拡張DLLが読み込まれてなくてもプログラムの動作には影響ない。パフォーマンスデータの取得ができないだけ。  
+* イベントログの抑制  
+http://dcx.sap.com/1101/ja/dbadmin_ja11/suppressing-database-dbengine1111.html
+レベルでの抑制はできるようだが特定のイベントログを抑制することはできないようだ。
 
 ## 8/3
 
