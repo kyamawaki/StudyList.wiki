@@ -1,7 +1,11 @@
 ## 8/4
 
-・Outlookがプロファイル読み込み中で止まる  
+* Outlookがプロファイル読み込み中で止まる  
 https://answers.microsoft.com/ja-jp/msoffice/forum/all/office365/dc7189b8-4336-45ee-9e43-a9b6810d920a
+結局、再起動で直った。
+* VSCodeのデバッグ設定  
+指定フォルダに移動して "$ code ."を実行。画面右下に設定を追加するかどうかの通知が出るので、Yesを押して作成する。  
+https://www.atmarkit.co.jp/ait/articles/1709/01/news034.html
 
 ## 8/3
 
