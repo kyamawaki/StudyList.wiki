@@ -1,6 +1,6 @@
 ## 8/4
 
-・Outlookがプロファイル読み込み中で止まる
+・Outlookがプロファイル読み込み中で止まる  
 https://answers.microsoft.com/ja-jp/msoffice/forum/all/office365/dc7189b8-4336-45ee-9e43-a9b6810d920a
 
 ## 8/3
