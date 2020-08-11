@@ -1,3 +1,8 @@
+## 8/11
+
+* NTPのレジストリ  
+https://www.atmarkit.co.jp/ait/articles/1207/12/news146_4.html
+
 ## 8/4
 
 * Outlookがプロファイル読み込み中で止まる  
