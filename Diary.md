@@ -1,7 +1,9 @@
 ## 8/11
 
 * NTPのレジストリ  
-https://www.atmarkit.co.jp/ait/articles/1207/12/news146_4.html
+https://www.atmarkit.co.jp/ait/articles/1207/12/news146_4.html  
+* サービスの遅延開始  
+https://qastack.jp/superuser/285653/what-does-delayed-start-do-in-startup-type-for-a-windows-service  
 
 ## 8/4
 
