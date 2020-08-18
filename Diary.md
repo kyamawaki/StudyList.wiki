@@ -1,3 +1,11 @@
+## 8/18
+
+* MIRの配信  
+rtsp://xxx.yyy.zzz.fff/video1  
+
+* リモートデスクトップにCtrl+Alt+Delを送信  
+Ctrl+Alt+End  
+
 ## 8/11
 
 * NTPのレジストリ  
