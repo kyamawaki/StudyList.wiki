@@ -1,3 +1,13 @@
+## 8/26
+
+* log4netで日付フォルダにログを出力する  
+```
+<param name="File" type="log4net.Util.PatternString" value="C:\log\Info\%date{yyyyMM}\Info.log" />
+```
+
+* Gpartedによるパーティションサイズ変更  
+qiitaに書く予定
+
 ## 8/18
 
 * MIRの配信  
