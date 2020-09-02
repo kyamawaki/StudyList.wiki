@@ -1,3 +1,24 @@
+## 9/2
+
+* iconv.soのインストール
+1. ホームページからソースをダウンロード(https://www.gnu.org/software/libiconv/)
+2. ビルド
+```
+$ ./configure --prefix=/usr/local
+$ make
+$ make install  //sudoをつけたほうが良い？
+```
+3. 設定を編集して再読み込み
+```
+# vi /etc/ld.so.conf
+/usr/local/lib
+# ldconfig
+```
+4. バージョン確認
+```
+$ iconv --version
+```
+
 ## 8/26
 
 * log4netで日付フォルダにログを出力する  
