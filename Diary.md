@@ -1,3 +1,8 @@
+## 9/15
+
+* Docker
+  * Y：bitnami redmineダウンロード
+
 ## 9/14
 
 * MIRAI
