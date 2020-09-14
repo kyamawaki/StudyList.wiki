@@ -1,5 +1,10 @@
 ## 9/14
 
+* MIRAI
+  * Y：XMLを辞書に登録
+  * W：XmlTextReaderよりXmlReaderが推奨されていた
+  * W：XmlTextWriterもXmlWriterに変更する
+
 * MIRサポート (#22808)
   * Y：障害再現実験⇒再現しない。
   * Y：ログがないので調べようがない⇒推測で回答。
