@@ -1,7 +1,7 @@
 ## 9/14
 
 * MIRAI
-  * Y：XMLを辞書に登録
+  * Y：XMLからワークリストを読み込んで辞書に登録
   * W：XmlTextReaderよりXmlReaderが推奨されていた
   * W：XmlTextWriterもXmlWriterに変更する
 
