@@ -1,5 +1,10 @@
 ## 9/15
 
+* MIR
+  * Y：NexusImageImporterの表示順調査
+  * W：面倒くさがらずに試験データをきちんと作る
+  * T：メールを書く速度を上げる（抜けなくできているか？）
+
 * Docker
   * Y：bitnami redmineダウンロード
 
