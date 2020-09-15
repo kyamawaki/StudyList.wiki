@@ -1,5 +1,14 @@
 ## 9/15
 
+* VMware仮想ディスクタイプ
+  * Y：ダイナミックから固定に変更
+  * W：vmware-vdiskmanager.exe を使用。
+  ```
+  >vmware-vdiskmanager.exe -r src.vmdk -t 2 dst.vmdk
+  ```
+
+## 9/15
+
 * MIRAI
   * Y：検査開始コマンド仕様変更
 
