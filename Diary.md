@@ -1,3 +1,11 @@
+## 9/16
+
+* Redmine
+  * Y：公式dockerをダウンロードして実行
+  * W：Bitnami RedmineはMySqlを使ったドキュメントがなかった。（なので公式に変更）
+  * W：docker run の-pオプションでポートマッピングを実現できる。
+  * T：MySqlコンテナを使ったRedmineの実行
+
 ## 9/15
 
 * VMware仮想ディスクタイプ
