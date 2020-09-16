@@ -1,5 +1,8 @@
 ## 9/16
 
+* MIR
+  * Y：原因追及のための情報提供依頼
+
 * Redmine
   * Y：公式dockerをダウンロードして実行
   * W：Bitnami RedmineはMySqlを使ったドキュメントがなかった。（なので公式に変更）
