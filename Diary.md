@@ -1,5 +1,9 @@
 ## 9/16
 
+* MIRAI
+  * Y：XMLから検査情報取得
+  * X：XmlWriterは制御コード(1B)を出力できない。XmlTextWriterはできていたのだが...
+
 * MIR
   * Y：原因追及のための情報提供依頼
 
