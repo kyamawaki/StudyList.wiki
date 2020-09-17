@@ -1,8 +1,53 @@
+## 9/17
+
+* MIRAI
+  * Y：検査情報をプロパティに設定
+  * W：System.Reflecttionを使えばメンバー一覧を取得したり、型を調べることができる。
+  * W：Generic型を使えば色々と異なる型ごとに同じようなメソッドを作らなくても良い。（まだ理解が浅いけど)
+  ```
+        // プロパティ操作
+        PropertyInfo [] propertyInos = typeof(StudyObjectCommon).GetProperties();
+        foreach(PropertyInfo property in propertyInos)
+        {
+            // 文字列で調べているけど、もう少しスマートにならない？
+            if(property.PropertyType.ToString() == "System.Int32")
+            {
+                property.SetValue(this, ParseGen<int>("100", (int)property.GetValue(this)));
+            }
+        }
+
+        /// <summary>
+        /// 文字列を指定の方に変換する
+        /// </summary>
+        public static object ParseGen<T>(string str, object org)
+        {
+            var conv = System.ComponentModel.TypeDescriptor.GetConverter(typeof(T));
+            if (conv.CanConvertFrom(str.GetType()) == false)
+            {
+                return org;
+            }
+            return conv.ConvertFromString(str);
+        }
+
+        /// <summary>
+        /// 文字列をenumに変換する
+        /// </summary>
+        public static TEnum ParseGenEnum<TEnum>(string str, TEnum org) where TEnum : struct
+        {
+            object result;
+            if (Enum.TryParse(org.GetType(), str, false, out result))
+            {
+                return (TEnum)result;
+            }
+            return org;
+        }
+
+  ```
 ## 9/16
 
 * MIRAI
   * Y：XMLから検査情報取得
-  * X：XmlWriterは制御コード(1B)を出力できない。XmlTextWriterはできていたのだが...
+  * W：XmlWriterは制御コード(1B)を出力できない。XmlTextWriterはできていたのだが...
 
 * MIR
   * Y：原因追及のための情報提供依頼
