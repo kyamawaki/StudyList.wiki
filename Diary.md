@@ -1,6 +1,28 @@
 ## 9/17
 
 * MIRAI
+  * Y：検査情報をJSONに変換
+  * W：文字列の""をJSON出力したくないときは、プロパティの規定値を""にし、デフォルト値を出力しないようにすればよい。
+  * W：プロパティの規定値を設定するのは.netの機能。(System.ComponentModel)
+  ```
+  using System.ComponentModel;
+  class Hoge
+  {
+    [DefaultValue("")]
+    public string Property {get; set;}
+  }
+
+  void Serialize()
+  {
+      JsonSerializerSettings settings = new JsonSerializerSettings()
+      {
+           DefaultValueHandling = DefaultValueHandling.Ignore
+      };
+      string content = JsonConvert.SerializeObject(this, Formatting.Indented, settings);
+  }
+  ```
+
+* MIRAI
   * Y：検査情報をプロパティに設定
   * W：System.Reflecttionを使えばメンバー一覧を取得したり、型を調べることができる。
   * W：Generic型を使えば色々と異なる型ごとに同じようなメソッドを作らなくても良い。（まだ理解が浅いけど)
