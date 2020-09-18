@@ -1,3 +1,15 @@
+## 9/18
+
+* MIRAI
+  * Y：VSCodeでCtrl+Shift+Bでビルドが一発で実行できるように設定変更した
+  * W：task.jsonのgroup内にビルドがデフォルト動作であることを設定すれば良い
+  ```
+            "group": {
+                "kind": "build",
+                "isDefault": true  // Ctrl+Shift+Bで実行
+            },
+  ```
+
 ## 9/17
 
 * MIRAI
