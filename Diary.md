@@ -1,6 +1,13 @@
 ## 9/18
 
-* MIRAI
+* QT
+  * Y：素のWidgitアプリをビルドすると"Cannot find -lGL"が出たので、libGL.soにシンボリックリンクを通した。
+  ```
+    sudo ln -s /usr/lib/x86_64-linux-gnu/mesa/libGL.so.1 /usr/lib/x86_64-linux-gnu/libGL.so
+  ```
+  * W：Ubuntu16.04ではlibGLは次のディレクトリにある。"/usr/lib/x86_64-linux-gnu/mesa"
+
+* VSCode
   * Y：VSCodeでCtrl+Shift+Bでビルドが一発で実行できるように設定変更した
   * W：task.jsonのgroup内にビルドがデフォルト動作であることを設定すれば良い
   ```
