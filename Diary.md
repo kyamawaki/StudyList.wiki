@@ -1,5 +1,8 @@
 ## 9/19
 
+* Redmine
+  * W：管理者でログイン。初期アカウントとパスワードは"admine/admin"
+
 * MySql
   * Y：データベースフォルダの存在する場所を調べた
   * W：mysql > select @@datadir; でフォルダがわかる
