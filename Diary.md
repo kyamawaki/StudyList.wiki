@@ -1,3 +1,9 @@
+## 9/19
+
+* MySql
+  * Y：データベースフォルダの存在する場所を調べた
+  * W：mysql > select @@datadir; でフォルダがわかる
+
 ## 9/18
 
 * VSCode
