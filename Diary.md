@@ -1,3 +1,18 @@
+## 9/20
+
+* Docker
+  * W：Dockerのコンテナにログインするコマンドは次の通り。
+  ```
+  sudo docker exec -it <container_name>
+  ```
+
+* MySql
+  * W：MySqlの文字コードを調べるのは次のコマンド
+  ```
+  show variables like 'character%';
+  ```
+
+
 ## 9/19
 
 * Redmine
