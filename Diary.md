@@ -30,7 +30,23 @@
   ```
   show variables like 'character%';
   ```
+  * W：MySqlおよびRedmineでを日本語対応するにはdocker-component.ymlのdb側に次の設定を追加
+  ```
+  db:
+    # 日本語を取り扱えるようにする
+    command: mysqld --character-set-server=utf8 --collation-server=utf8_unicode_ci
+    volumes:
+      # Redmineで日本語入力できるようにする
+      - /redmine/conf/mysql/my.cnf:/etc/mysql/conf.d/my.cnf
 
+  /// my.conf
+  [mysqld]
+  character-set-server=utf8
+  collation-server=utf8_general_ci
+
+  [client]
+  default-character-set=utf8
+  ```
 
 ## 9/19
 
