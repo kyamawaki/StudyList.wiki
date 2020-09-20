@@ -1,12 +1,31 @@
 ## 9/20
 
+* Redmine verup
+  * Y：mysqlコンテナでデータベースのリストア
+  ```
+  mysql.exe" -u redmine -p -D Redmine --default-character-set=utf8 < [file]
+  ```
+  * Y：Redmineコンテナのマイグレーション
+  * W：マイグレーションしないとプロジェクトページへの遷移などでエラーになる。
+
+  ```
+  rake generate_secret_token     // 秘密鍵の生成
+  set RAILS_ENV=production       // 環境の設定
+  rake db:migrate                // マイグレート
+  rake redmine:load_default_data // デフォルトデータの登録
+  ```
+
 * Docker
   * W：Dockerのコンテナにログインするコマンドは次の通り。
   ```
-  sudo docker exec -it <container_name>
+  sudo docker exec -it <container_name> bash
   ```
 
 * MySql
+  * W：ログインは次のコマンド
+  ```
+  mysql -u <user> -p  // userは指定がなければrootとする
+  ```
   * W：MySqlの文字コードを調べるのは次のコマンド
   ```
   show variables like 'character%';
