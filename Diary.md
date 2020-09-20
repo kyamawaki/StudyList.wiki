@@ -1,6 +1,21 @@
 ## 9/20
 
 * Redmine verup
+  * Y：プラグインのインストール
+  * W：プラグインのフォルダ名は変更が必要になることが多い。各プラグインのReadme.MDを参照
+  * W：redmineのみ再起動するときは "sudo docker restart <container name> "
+
+* Redmine View-Csutomizeプラグインのインストール
+  * Y：View-Csutomizeのダウンロード(Gitリポジトリからzip取得）
+  * Y：プラグインのフォルダ名を変更"redmine-view-customize-master"⇒"view_customize"
+  * Y：Readme.MDのインストール指示書に従い、インストール
+  ```
+  bundle install --without development test
+  bundle exec rake redmine:plugins:migrate RAILS_ENV=production
+  ```
+  * Y：コンテナは再起動せずに、redmine再起動
+
+* Redmine verup
   * Y：mysqlコンテナでデータベースのリストア
   ```
   mysql.exe" -u redmine -p -D Redmine --default-character-set=utf8 < [file]
