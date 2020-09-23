@@ -1,3 +1,27 @@
+## 9/23
+
+* C++をC型APIに変換する
+  * W：ヘッダだけでなくソースコードにも"extern C"が必要。（ちょっと怪しい）
+  ```
+  extern "C" int JisToSjis(char* src, char* dst, int length)
+  {
+  }
+  ```
+* C++からC#にバッファを渡す
+  * W：C#側でバッファを用意して、C++側で値を設定してもらう。型としてはInt Ptrを使用する
+  * W：バッファはAllocCoTaskMem()を使って確保する
+  ```
+  System.IntPtr src = Marshal.AllocCoTaskMem(Marshal.SizeOf(typeof(char)) * length);
+  System.IntPtr dst = Marshal.AllocCoTaskMem(Marshal.SizeOf(typeof(char)) * length);
+  Marshal.Copy(orgData, 0, src, length);
+  int covertedLen = ConvSrcToDst(src, dst, orgData.Length);
+  Marshal.Copy(dst, covertedData, 0, convertedLen);
+  Marshal.FreeCoTaskMem(src);
+  Marshal.FreeCoTaskMem(dst);
+  }
+  ```
+
+
 ## 9/20
 
 * Redmine verup
