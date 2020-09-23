@@ -3,7 +3,7 @@
 * C++をC型APIに変換する
   * W：ヘッダだけでなくソースコードにも"extern C"が必要。（ちょっと怪しい）
   ```
-  extern "C" int JisToSjis(char* src, char* dst, int length)
+  extern "C" int ConvSrcToDst(char* src, char* dst, int srcLen, int dstLen)
   {
   }
   ```
@@ -14,7 +14,7 @@
   System.IntPtr src = Marshal.AllocCoTaskMem(Marshal.SizeOf(typeof(char)) * length);
   System.IntPtr dst = Marshal.AllocCoTaskMem(Marshal.SizeOf(typeof(char)) * length);
   Marshal.Copy(orgData, 0, src, length);
-  int covertedLen = ConvSrcToDst(src, dst, orgData.Length);
+  int covertedLen = ConvSrcToDst(src, dst, length, length);
   Marshal.Copy(dst, covertedData, 0, convertedLen);
   Marshal.FreeCoTaskMem(src);
   Marshal.FreeCoTaskMem(dst);
