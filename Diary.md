@@ -1,7 +1,22 @@
+## 9/25
+
+* 構造体の初期化
+  * W：C++の構造体はコンストラクタを書くことでメンバーを初期化できる。
+  ```
+  struct Sample
+  {
+    string hoge;
+
+    Sample()
+    {
+        hoge = "init member";
+    };
+  ```
+
 ## 9/23
 
 * C++をC型APIに変換する
-  * W：ヘッダだけでなくソースコードにも"extern C"が必要。（ちょっと怪しい）
+  * W：ヘッダだけでなくソースコードにも"extern C"が必要。
   ```
   extern "C" int ConvSrcToDst(char* src, char* dst, int srcLen, int dstLen)
   {
