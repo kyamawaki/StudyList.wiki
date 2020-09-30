@@ -1,3 +1,8 @@
+## 9/30
+
+* Gitのリモートブランチは"git push origin --delete branch-name"で削除できる。
+* Gitのリベースはリベースしたいブランチをチェックアウトした後、"git rebase branch-name"でできる。
+
 ## 9/25
 
 * 構造体の初期化
