@@ -1,3 +1,12 @@
+## 10/07
+
+* UbuntuからWindows10の共有フォルダをマウントする際の注意  
+基本的にはmount.cifsでできるが、versionを指定する必要があった。
+  ```
+  sudo mkdir /mnt/hoge
+  sudo mount.cifs -o 'vers=2.0,username=USER,password=PWD' //共有フォルダ /mnt/hoge
+  ```
+
 ## 9/30
 
 * Gitのリモートブランチは"git push origin --delete branch-name"で削除できる。
