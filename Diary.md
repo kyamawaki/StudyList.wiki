@@ -1,9 +1,11 @@
 ## 10/08
 
+* mountしたユーザーを調べる  
+  fuser -b /mnt/hoge  
+
 * sudo でアカウント入力をさせない方法  
   vi sudo を使う  
   https://qiita.com/RyodoTanaka/items/e9b15d579d17651650b7
-
 
 ## 10/07
 
