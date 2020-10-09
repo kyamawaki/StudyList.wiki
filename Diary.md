@@ -1,3 +1,12 @@
+## 10/09
+
+* Windowsの共有フォルダにおいたSQLiteデータベースが編集できない  
+  "byte range block"という機能が問題になるらしい。（要調査）  
+  編集できるようにするには、mountするときnobrlオプションをつけると良い。
+  ```
+  sudo mount.cifs -o 'vers=2.0,username=USER,password=PWD,nobrl' //共有フォルダ /mnt/hoge
+  ```
+
 ## 10/08
 
 * mountしたユーザーを調べる  
