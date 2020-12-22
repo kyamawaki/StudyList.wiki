@@ -2,6 +2,7 @@
 
 * Ubuntu 18.04 LTSでapt-getできない。  
   /etc/apt/apt.conf.d/ にプロキシ設定ファイルを書いても、apt-getで接続エラーが出る。
+
 ```
 エラー:1 http://jp.archive.ubuntu.com/ubuntu bionic InRelease                 
   jp.archive.ubuntu.com:80 (160.26.2.187) へ接続できませんでした。接続がタイムアウトしました
@@ -15,7 +16,16 @@
   Defaults env_keep="http_proxy"
   Defaults env_keep+="https_proxy"
   ```
-  https://qiita.com/katoken-0215/items/18f9b8553f8ad4117d79
+  https://qiita.com/katoken-0215/items/18f9b8553f8ad4117d79  
+  
+* VirtualBox Guest Additions in Ubuntuがインストールできない。  
+  GCCなどが必要なので  build-essential をインストールする。  
+  ```
+  sudo apt install build-essential dkms linux-headers-$(uname -r)
+  ```
+  デスクトップに表示されているCDアイコンをダブルクリック。  
+  ファイラーが開くので「ソフトウェアの実行」をクリックしてインストール。  
+
 ## 12/01
 
 * ssh-agentの利用
