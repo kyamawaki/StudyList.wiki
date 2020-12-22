@@ -1,3 +1,21 @@
+## 12/22
+
+* Ubuntu 18.04 LTSでapt-getできない。  
+  /etc/apt/apt.conf.d/ にプロキシ設定ファイルを書いても、apt-getで接続エラーが出る。
+```
+エラー:1 http://jp.archive.ubuntu.com/ubuntu bionic InRelease                 
+  jp.archive.ubuntu.com:80 (160.26.2.187) へ接続できませんでした。接続がタイムアウトしました
+```
+  原因はsudoが環境設定を引き継いでくれいないため。  
+  sudo -E apt-get update でパッケージをアップデートできた。  
+  https://qiita.com/showsuzu/items/9ee031208d38ff8ac889#comments  
+
+  もしくは /etc/sudoers.d にproxyにプロキシ設定を保存する方法もある。  
+  ```
+  Defaults env_keep="http_proxy"
+  Defaults env_keep+="https_proxy"
+  ```
+  https://qiita.com/katoken-0215/items/18f9b8553f8ad4117d79
 ## 12/01
 
 * ssh-agentの利用
