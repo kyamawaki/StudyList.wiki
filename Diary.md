@@ -1,5 +1,31 @@
 ## 1/1
 
+* Docker compose のインストールでSSLエラー
+
+  次のコマンドを実行（※ sudo -Eオプションをつけている）
+```
+sudo -E curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+```
+
+  次のエラーメッセージが表示された。  
+```
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   651  100   651    0     0   2679      0 --:--:-- --:--:-- --:--:--  2668
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.haxx.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+```
+
+curl -k (証明書の検証をオフにする)オプションを追加することで回避。（推奨はされないと思う)  
+```
+sudo -E curl -k -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+```
+
 * curlのproxy  
   .bashrcに下記内容を追加。（必要かどうかは不明）
 ```
