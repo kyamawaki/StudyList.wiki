@@ -1,5 +1,12 @@
 ## 1/1
 
+* curlのproxy  
+  .bashrcに下記内容を追加。（必要かどうかは不明）
+```
+$ export http_proxy=http://proxy.example.com:8080　
+$ export https_proxy=http://proxy.example.com:8080
+```
+
 * E: ロック /var/lib/dpkg/lock が取得できませんでした。-open(11:リソースが一時的に利用できません）の回避
 
 ```
