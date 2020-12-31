@@ -1,3 +1,20 @@
+## 1/1
+
+* docker run hello-worldがダウンロードできない  
+  /etc/systemd/system/docker.service.d/にhttp-proxy.conf, https-proxy.confを追加する。  
+  ファイルの内容は次の通り。  
+```
+[Service]
+Environment="HTTP_PROXY=http://proxy_address:port/"
+```
+  設定後、Dockerのリロードを行う。
+```
+sudo systemctl daemon-reload
+sudo systemctl restart docker
+sudo docker run hello-world
+```
+参考)https://ichinari.work/docker_proxy_20190729
+
 ## 12/22
 
 * Ubuntu 18.04 LTSでapt-getできない。  
