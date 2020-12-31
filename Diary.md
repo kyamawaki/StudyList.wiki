@@ -1,5 +1,13 @@
 ## 1/1
 
+* E: ロック /var/lib/dpkg/lock が取得できませんでした。-open(11:リソースが一時的に利用できません）の回避
+
+```
+$ sudo rm /var/lib/dpkg/lock
+```
+
+参考)https://marginalia.hatenablog.com/entry/2019/07/03/133854 
+
 * docker run hello-worldがダウンロードできない  
   /etc/systemd/system/docker.service.d/にhttp-proxy.conf, https-proxy.confを追加する。  
   ファイルの内容は次の通り。  
